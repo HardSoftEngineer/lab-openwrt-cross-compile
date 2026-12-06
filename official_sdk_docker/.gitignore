@@ -1,0 +1,18 @@
+# OpenWrt SDK build artifacts
+/bin/
+
+# Temporary files
+/tmp/
+*.log
+*.tmp
+
+# Editor and IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
